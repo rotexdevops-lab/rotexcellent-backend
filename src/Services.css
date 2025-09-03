@@ -1,0 +1,11 @@
+.service-flash {
+  box-shadow: 0 0 32px 8px #FFD600;
+  filter: brightness(1.1);
+  animation: serviceFlash 1.5s linear infinite;
+}
+
+@keyframes serviceFlash {
+  0% { filter: brightness(1.1); box-shadow: 0 0 32px 8px #FFD600; }
+  50% { filter: brightness(1.4); box-shadow: 0 0 64px 16px #FFD600; }
+  100% { filter: brightness(1.1); box-shadow: 0 0 32px 8px #FFD600; }
+}
